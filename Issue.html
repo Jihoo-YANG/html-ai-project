@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AI ChatBot</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+ 
+    /* Global Styles */
+ 
+    body {
+ 
+      margin: 0;
+ 
+      font-family: 'Poppins', sans-serif;
+ 
+      background: linear-gradient(135deg, #004aad, #ffd700);
+ 
+      color: #222;
+ 
+      line-height: 1.6;
+ 
+    }
+ 
+    /* Header */
+ 
+    header {
+ 
+      position: fixed;
+ 
+      top: 0;
+ 
+      left: 0;
+ 
+      width: 100%;
+ 
+      display: flex;
+ 
+      justify-content: flex-start;
+ 
+      padding: 20px 40px;
+ 
+      background: rgba(255, 255, 255, 0.85);
+ 
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+ 
+      z-index: 1000;
+ 
+      transition: background 0.3s ease;
+ 
+    }
+ 
+    header a {
+ 
+      margin-right: 30px;
+ 
+      text-decoration: none;
+ 
+      color: #004aad;
+ 
+      font-weight: 600;
+ 
+      transition: color 0.3s ease;
+ 
+    }
+ 
+    header a:hover {
+ 
+      color: #ffd700;
+ 
+    }
+ 
+    /* Hero Section */
+ 
+    .hero {
+ 
+      height: 100vh;
+ 
+      display: flex;
+ 
+      align-items: center;
+ 
+      justify-content: center;
+ 
+      text-align: center;
+ 
+      color: #fff;
+ 
+      background: linear-gradient(135deg, rgba(0,74,173,0.9), rgba(255,215,0,0.9));
+ 
+      padding: 0 20px;
+ 
+    }
+ 
+    .hero h1 {
+ 
+      font-size: 3rem;
+ 
+      margin-bottom: 20px;
+ 
+      animation: fadeInDown 1s ease;
+ 
+    }
+ 
+    .hero p {
+ 
+      font-size: 1.2rem;
+ 
+      max-width: 600px;
+ 
+      margin: 0 auto;
+ 
+      animation: fadeInUp 1.5s ease;
+ 
+    }
+ 
+    @keyframes fadeInDown {
+ 
+      from { opacity: 0; transform: translateY(-30px); }
+ 
+      to { opacity: 1; transform: translateY(0); }
+ 
+    }
+ 
+    @keyframes fadeInUp {
+ 
+      from { opacity: 0; transform: translateY(30px); }
+ 
+      to { opacity: 1; transform: translateY(0); }
+ 
+    }
+ 
+    /* Main Layout */
+ 
+    main {
+ 
+      display: flex;
+ 
+      flex-wrap: wrap;
+ 
+      padding: 100px 40px 40px;
+ 
+      gap: 20px;
+ 
+    }
+ 
+    .left-image {
+ 
+      flex: 1 1 40%;
+ 
+      padding-right: 20px;
+ 
+      display: flex;
+ 
+      align-items: center;
+ 
+      justify-content: center;
+ 
+    }
+ 
+    .left-image img {
+ 
+      width: 400px;        /* Bigger image */
+ 
+      max-width: 100%;     /* Prevent overflow on very small containers */
+ 
+      height: auto;
+ 
+      border-radius: 12px;
+ 
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+ 
+      transition: transform 0.3s ease;
+ 
+    }
+ 
+    .left-image img:hover {
+ 
+      transform: scale(1.05);
+ 
+    }
+    .right-content {
+ 
+      flex: 1 1 55%;
+ 
+      display: flex;
+ 
+      flex-direction: column;
+ 
+      justify-content: space-between;
+ 
+    }
+ 
+    .section {
+ 
+      background: rgba(255, 255, 255, 0.95);
+ 
+      padding: 25px;
+ 
+      margin-bottom: 30px;
+ 
+      border-radius: 12px;
+ 
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+ 
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+ 
+    }
+ 
+    .section:hover {
+ 
+      transform: translateY(-5px);
+ 
+      box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+ 
+    }
+ 
+    .section h2 {
+ 
+      margin-top: 0;
+ 
+      color: #004aad;
+ 
+    }
+ 
+    /* Footer */
+ 
+    footer {
+ 
+      text-align: center;
+ 
+      padding: 25px;
+ 
+      background: rgba(255,255,255,0.85);
+ 
+      margin-top: 40px;
+ 
+      font-size: 0.9em;
+ 
+    }
+ 
+    /* Responsive */
+ 
+    @media (max-width: 768px) {
+ 
+      main {
+ 
+        flex-direction: column;
+ 
+        padding: 100px 20px 40px;
+ 
+      }
+ 
+      .left-image, .right-content {
+ 
+        flex: 1 1 100%;
+ 
+        padding: 0;
+ 
+      }
+ 
+      .left-image {
+ 
+        margin-bottom: 20px;
+ 
+      }
+ 
+      .left-image img {
+ 
+        width: 260px; /* Slightly smaller on mobile for better fit */
+ 
+      }
+ 
+    }
+</style>
+</head>
+<body>
+<!-- Header -->
+<header>
+<a href="index.html">Home Page</a>
+<a href="Issue.html">Impact</a>
+<a href="solution.html">Solutions</a>
+<a href="Perspective.html">Perspective</a>
+</header>
+<!-- Hero Section -->
+<section class="hero" id="home">
+<div>
+<h1>Different Impacts</h1>
+<p>- Issue - Causes - Consequences</p>
+</div>
+</section>
+<!-- Main Content -->
+<main>
+<div class="left-image">
+<img src="Designer.jpg" alt="AI">
+</div>
+<div class="left-image">
+<img src="qaz.jpg" alt="critical thinking">
+</div>
+<div class="right-content">
+<div class="section">
+<h2>1. Academic Integrity</h2>
+<p>The issue of academic integrity arises when students begin to substitute chatbot generated work for their own. The cause lies in the seductive ease of AI tools, which offer polished essays and instant solutions at the click of a button. The effect is a classroom where teachers struggle to distinguish authentic student voices from machine made responses leaving genuine effort overshadowed by shortcuts. The consequence is far reaching trust in education weakens, assessments lose meaning,and graduates risk entering the world without the critical thinking skills that true learning is meant to cultivate.</p>
+</div>
+<div class="section">
+<h2>2. Critical Thinking and Creativity</h2>
+<p>A pressing issue in schools is the erosion of independent thought and creativity when chatbots dominate learning. The cause is the instant gratification of readymade answers, which bypasses the messy but essential process of problemsolving and exploration. The effect is a narrowing of imagination, as student work becomes uniform, predictable, and stripped of originality. The consequence is profound a generation less capable of innovation, less resilient in the face of complexity, and less prepared to challenge the world with fresh ideas.</p>
+</div>
+<div class="section">
+<h2>3. Human Connection</h2>
+<p>The issue of human connection emerges when chatbots begin to replace the role of mentors and peers in education. The cause is the increasing reliance on AI as a convenient substitute for guidance and collaboration. The effect is a quieter, more isolated classroom, where students turn to machines for answers instead of building relationships with teachers and classmates. The consequence is the weakening of empathy, communication, and social skills qualities that no algorithm can replicate leaving learners informed but emotionally unprepared for the demands of life beyond school.</p>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer>
+ 
+    © 2026 AI Homepage Project | Student Learning Resource
+</footer>
+<!-- JavaScript: Header color change on scroll -->
+<script>
+ 
+    window.addEventListener('scroll', function() {
+ 
+      const header = document.querySelector('header');
+ 
+      if (window.scrollY > 50) {
+ 
+        header.style.background = 'rgba(0, 74, 173, 0.9)';
+ 
+        header.style.color = '#fff';
+ 
+      } else {
+ 
+        header.style.background = 'rgba(255, 255, 255, 0.85)';
+ 
+        header.style.color = '#000';
+ 
+      }
+ 
+    });
+</script>
+</body>
+</html>
